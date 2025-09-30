@@ -7,10 +7,3 @@ function signUP() {
   });
 }
 
-
-
-function set() {
-  var input = document.getElementById("input");
-
-  input.value = "faraz";
-}
